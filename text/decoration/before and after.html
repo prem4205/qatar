@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{height: 200px;
+        width: 300px;
+        background-color:red ;
+        position: relative;
+    }
+    .box:after{
+        content:" ";
+        height: 50px;
+        width: 50px;
+        position: absolute;
+        top: 0%;
+        background-color: yellow;
+
+    }
+    .box:before{
+        content:"";
+        height: 45px;
+        width: 45px;
+        position: absolute;
+        right: 0%;
+        bottom: 0%;
+        background-color: yellow;
+
+    }
+</style>
+<body>
+    <div class="box" >
+        <div class="box:after"></div>
+        <div class="box:before"></div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .loader-box{
+      height: 200px;
+      width: 100px;
+      background-color:white;
+       border: 2px solid black;
+       display: flex;
+       align-items: center;
+       justify-content: space-around;
+       
+    }
+    .load{
+        height: 100px;
+        width: 25px;
+        background-color: black;
+        animation: l1 2s infinite;
+    }
+    .loader-1{
+        animation-delay: 200ms;
+    }
+    .loader-2{
+        animation-delay: 500ms;
+    }
+    .loader-3{
+        animation-delay: 700ms;
+    }
+    
+    @keyframes l1 {
+        0%,100%{
+            height: 100px;
+        }
+        50%{
+            height: 0px;
+
+        }
+    
+    }
+</style>
+<body>
+   <div class="loader-box" >
+    <div class="load loader-1"></div>
+    <div class="load loader-2"></div>
+    <div class="load loader-3"></div>
+   </div>   
+</body>
+</html>
